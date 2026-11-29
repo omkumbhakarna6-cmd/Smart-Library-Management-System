@@ -1,0 +1,5 @@
+[
+{"book_id":"B1001","title":"The Great Gatsby","author":"F. Scott Fitzgerald","publisher":"Scribner","category":"Fiction","available":true,"price":10.99,"shelf_number":"A-14","isbn":["978","0743273565"],"publication":[1925,"1st Edition","Scribner"]},
+{"book_id":"B1002","title":"Dune","author":"Frank Herbert","publisher":"Ace","category":"Sci-Fi","available":true,"price":14.5,"shelf_number":"B-02","isbn":["978","0441172719"],"publication":[1965,"1st Edition","Ace"]},
+{"book_id":"B1003","title":"1984","author":"George Orwell","publisher":"Secker & Warburg","category":"Fiction","available":false,"price":9.99,"shelf_number":"A-08","isbn":["978","0451524935"],"publication":[1949,"1st Edition","Secker & Warburg"]}
+]
